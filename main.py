@@ -23,3 +23,5 @@ elif already_Knew.lower() == "no":
     print("I'm glad you learned something new!")
 else:
     print("Please enter yes or no.")
+
+print("\nThere are many more facts to discover! run again to learn more.")
